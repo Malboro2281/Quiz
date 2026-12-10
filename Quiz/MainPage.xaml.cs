@@ -10,6 +10,8 @@ public partial class MainPage : ContentPage
             new[] { "Himalaje.", "Alpy.", "Tatry." }, 2),
         new Pytanie("zad2.jpg", "Zwierzę na zdjęciu to",
             new[] { "owczarek.", "wilk.", "kozica." }, 0),
+        new Pytanie("zad3.jpg", "Wybierz liczbe",
+            new[] { "1.", "2.", "3." }, 0)
     };
 
     private RadioButton[] polaOdpowiedzi;
