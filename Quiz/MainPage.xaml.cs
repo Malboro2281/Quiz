@@ -9,11 +9,12 @@ public partial class MainPage : ContentPage
         new Pytanie("zad3.jpg", "W oddali są widoczne",
             new[] { "Himalaje.", "Alpy.", "Tatry." }, 2),
         new Pytanie("zad2.jpg", "Zwierzę na zdjęciu to",
-            new[] { "owczarek.", "wilk.", "kozica." }, 0)
+            new[] { "owczarek.", "wilk.", "kozica." }, 0),
     };
 
     private RadioButton[] polaOdpowiedzi;
     private int numerPytania = 0;
+    private int punkty = 0;
 
     public MainPage()
     {
@@ -38,6 +39,9 @@ public partial class MainPage : ContentPage
 
     private void DalejClicked(object sender, EventArgs e)
     {
+        if (polaOdpowiedzi[pytania[numerPytania].Poprawna].IsChecked) punkty++;
+        LabelPunkty.Text = $"Punkty: {punkty}";
+
         numerPytania = (numerPytania + 1) % pytania.Count;
         PokazPytanie();
     }

@@ -33,6 +33,11 @@
                 HorizontalOptions="Center"
                 Clicked="DalejClicked" />
 
+        <Label x:Name="LabelPunkty"
+               Text="Punkty: 0"
+               TextColor="White"
+               HorizontalOptions="Center" />
+
     </VerticalStackLayout>
 
 </ContentPage>
