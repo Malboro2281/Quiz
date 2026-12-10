@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Quiz.MainPage"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="#2E7CB8">
+
+    <VerticalStackLayout Padding="10" Spacing="10">
+
+        <Image x:Name="Obraz"
+               Source="zad1.jpg"
+               HeightRequest="250"
+               HorizontalOptions="Center" />
+
+        <Label x:Name="TrescPytania"
+               Text="Które to schronisko?"
+               FontSize="22"
+               TextColor="White"
+               HorizontalOptions="Center" />
+
+        <RadioButton x:Name="Odpowiedz1"
+                     Content="Na Rysiance."
+                     TextColor="White" />
+        <RadioButton x:Name="Odpowiedz2"
+                     Content="Na Wielkiej Raczy."
+                     TextColor="White" />
+        <RadioButton x:Name="Odpowiedz3"
+                     Content="Na Wielkiej Rycerzowej."
+                     TextColor="White" />
+
+        <Button Text="DALEJ"
+                TextColor="White"
+                HorizontalOptions="Center" />
+
+    </VerticalStackLayout>
+
+</ContentPage>
